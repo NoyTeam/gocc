@@ -1,6 +1,6 @@
 module github.com/NoyTeam/gocc
 
-go 1.25.3
+go 1.26.3
 
 require (
 	github.com/liuzl/da v0.0.0-20180704015230-14771aad5b1d
